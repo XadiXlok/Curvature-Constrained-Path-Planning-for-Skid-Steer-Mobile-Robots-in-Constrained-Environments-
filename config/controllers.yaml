@@ -1,0 +1,64 @@
+waypoint_sorter:
+  ros__parameters:
+    spline_point_distance: 0.05
+    min_spline_points: 40
+    spline_fine_samples: 500
+
+follow_the_carrot_controller:
+  ros__parameters:
+    waypoint_topic: pursuitgoal
+    cmd_topic: cmd_vel
+    lookahead_tolerance: 0.05
+    lookahead_tolerance_help: 0.2
+    map_frame: map
+    base_frame: base_link
+    max_speed: 0.5
+    tc_topic: waypoints
+    min_speed: 0.2
+    max_turn_speed: 0.5
+
+pid_controller:
+  ros__parameters:
+    waypoint_topic: pursuitgoal
+    cmd_topic: cmd_vel
+    lookahead_tolerance: 0.05
+    lookahead_tolerance_help: 0.2
+    map_frame: map
+    base_frame: base_link
+    max_speed: 0.5
+    tc_topic: waypoints
+    min_speed: 0.2
+    max_turn_speed: 0.5
+
+pure_pursuit_controller:
+  ros__parameters:
+    waypoint_topic: pursuitgoal
+    cmd_topic: cmd_vel
+    wheelbase: 0.63
+    lookahead_tolerance: 0.05
+    lookahead_tolerance_help: 0.2
+    map_frame: map
+    base_frame: base_link
+    max_speed: 0.5
+    dist_lim: 1.0
+    tc_topic: waypoints
+    min_speed: 0.2
+    max_turn_speed: 0.5
+
+stanley_controller:
+  ros__parameters:
+    waypoint_topic: pursuitgoal
+    cmd_topic: cmd_vel
+    wheelbase: 0.63
+    lookahead_tolerance: 0.05
+    lookahead_tolerance_help: 0.2
+    map_frame: map
+    base_frame: base_link
+    max_speed: 0.5
+    tc_topic: waypoints
+    heading_err_gain: 1.0
+    cross_track_err_gain: 1.0
+    pursuit_gain: 0.5
+    min_speed: 0.2
+    max_turn_speed: 0.5
+    tc_visit_tolerance: 0.05
